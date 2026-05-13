@@ -1,16 +1,89 @@
-# React + Vite
+# Resumidor de Textos con IA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React y Vite que utiliza la API de Groq para generar resúmenes automáticos de textos usando inteligencia artificial.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Configuración de la API de Groq
 
-## React Compiler
+Este proyecto utiliza la API de Groq para generar los resúmenes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Necesitás crear una API Key desde:
 
-## Expanding the ESLint configuration
+https://console.groq.com/keys
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+# Crear archivo `.env`
+
+En la raíz del proyecto creá un archivo llamado:
+
+```env
+.env
+```
+
+Y agregá tu API Key:
+
+```env
+VITE_GROQ_API_KEY=tu_api_key
+```
+
+---
+
+## Tecnologías utilizadas
+
+- React
+- Vite
+- TailwindCSS
+- Groq API
+
+---
+
+# Instalación
+
+Cloná el repositorio:
+
+```bash
+git clone TU_REPOSITORIO
+```
+
+Entrá al proyecto:
+
+```bash
+cd nombre-del-proyecto
+```
+
+Instalá las dependencias:
+
+```bash
+npm install
+```
+
+---
+
+# Ejecutar el proyecto
+
+Iniciá el servidor de desarrollo:
+
+```bash
+npm run dev
+```
+
+Luego abrí:
+
+```txt
+http://localhost:5173
+```
+
+---
+
+# Importante
+
+El archivo `.env` contiene información privada y no debe subirse a GitHub.
+
+Asegurate de que `.env` esté agregado en tu `.gitignore`.
+
+---
+
+# Autor
+
+Proyecto creado por Francisco Villavicencio.
